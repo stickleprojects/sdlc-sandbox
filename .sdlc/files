@@ -47,6 +47,7 @@
 .sdlc/prompts/delivery-check.md
 .sdlc/prompts/spec-from-intent.md
 .sdlc/REVIEW.md
+.sdlc/runner-requirements.txt
 .sdlc/scripts/agent-identity.sh
 .sdlc/scripts/agent-session.sh
 .sdlc/scripts/agent.sh
