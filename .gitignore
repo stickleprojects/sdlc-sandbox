@@ -5,3 +5,21 @@ __pycache__/
 .env
 .env.*
 .claude/settings.local.json
+
+# claude-sdlc baseline (.sdlc/templates/gitignore)
+dist/
+build/
+coverage/
+.expo/
+.next/
+npm-debug.log*
+yarn-error.log*
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+!.env.example
+.DS_Store
+Thumbs.db
