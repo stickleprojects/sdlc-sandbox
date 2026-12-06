@@ -4,12 +4,14 @@ import { createServer, type Server } from "node:http";
 
 export function createApp(): Server {
   return createServer((req, res) => {
-    if (req.method === "GET" && req.url === "/health") {
+    // Route on the path alone: probes add query strings (0002).
+    const path = new URL(req.url ?? "/", "http://localhost").pathname;
+    if (req.method === "GET" && path === "/health") {
       res.writeHead(200, { "content-type": "application/json" });
       res.end(JSON.stringify({ status: "ok" }));
       return;
     }
-    if (req.method === "GET" && req.url === "/") {
+    if (req.method === "GET" && path === "/") {
       res.writeHead(200, { "content-type": "text/html; charset=utf-8" });
       res.end(
         "<!doctype html><title>StreamLite</title><h1>StreamLite</h1><p>Nothing to watch yet.</p>",

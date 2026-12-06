@@ -29,3 +29,15 @@ test("unknown paths return 404", async () => {
   const res = await fetch(`${base}/nope`);
   assert.equal(res.status, 404);
 });
+
+test("GET /health with a query string reports ok", async () => {
+  const res = await fetch(`${base}/health?probe=1`);
+  assert.equal(res.status, 200);
+  assert.deepEqual(await res.json(), { status: "ok" });
+});
+
+test("GET / with a query string serves the home page", async () => {
+  const res = await fetch(`${base}/?ref=probe`);
+  assert.equal(res.status, 200);
+  assert.match(await res.text(), /StreamLite/);
+});
