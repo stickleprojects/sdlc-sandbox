@@ -19,6 +19,7 @@
 .github/workflows/sdlc-claude-review.yml
 .github/workflows/sdlc-descopes.yml
 .github/workflows/sdlc-pr-title.yml
+.github/workflows/sdlc-review-started.yml
 .github/workflows/sdlc-spec-from-intent.yml
 .sdlc/agents/verifier.md
 .sdlc/docs/agent-identity.md
@@ -26,6 +27,7 @@
 .sdlc/docs/change-file.md
 .sdlc/docs/consumer-requests.md
 .sdlc/docs/overrides.md
+.sdlc/docs/public-repos.md
 .sdlc/docs/roadmap-format.md
 .sdlc/docs/roles.md
 .sdlc/docs/rules.md
@@ -56,6 +58,7 @@
 .sdlc/scripts/check-gate.sh
 .sdlc/scripts/check-plan-first.sh
 .sdlc/scripts/check-pr-title.sh
+.sdlc/scripts/check-tests-first.sh
 .sdlc/scripts/ci-changes.sh
 .sdlc/scripts/ci-change-thread.sh
 .sdlc/scripts/clause-check.sh
@@ -73,8 +76,10 @@
 .sdlc/scripts/review-current.sh
 .sdlc/scripts/review-denials.sh
 .sdlc/scripts/review-earlier-summary.sh
+.sdlc/scripts/review-event-policy.sh
 .sdlc/scripts/review-findings.sh
 .sdlc/scripts/review-posted.sh
+.sdlc/scripts/review-started.sh
 .sdlc/scripts/review-threads.sh
 .sdlc/scripts/spec-pr.sh
 .sdlc/scripts/sync-sdlc.sh
