@@ -1,4 +1,4 @@
 number = "0002"
 slug = "0002-health-query-string"
 title = "Health check with a query string returns 404"
-status = "open"
+status = "done"
