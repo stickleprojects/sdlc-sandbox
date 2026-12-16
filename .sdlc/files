@@ -58,6 +58,7 @@
 .sdlc/scripts/check-gate.sh
 .sdlc/scripts/check-plan-first.sh
 .sdlc/scripts/check-pr-title.sh
+.sdlc/scripts/check-stage.sh
 .sdlc/scripts/check-tests-first.sh
 .sdlc/scripts/ci-changes.sh
 .sdlc/scripts/ci-change-thread.sh
@@ -110,6 +111,7 @@
 .sdlc/src/sdlc/resolve.py
 .sdlc/src/sdlc/roadmap.py
 .sdlc/src/sdlc/routing.py
+.sdlc/src/sdlc/stages.py
 .sdlc/src/sdlc/sweep.py
 .sdlc/templates/adr.md
 .sdlc/templates/bug.md
