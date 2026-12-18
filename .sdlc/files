@@ -103,6 +103,7 @@
 .sdlc/skills/spec/SKILL.md
 .sdlc/skills/tooling.md
 .sdlc/src/sdlc/artifacts.py
+.sdlc/src/sdlc/branches.py
 .sdlc/src/sdlc/clauses.py
 .sdlc/src/sdlc/cli.py
 .sdlc/src/sdlc/__init__.py
