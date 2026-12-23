@@ -25,6 +25,7 @@
 .sdlc/docs/agent-identity.md
 .sdlc/docs/bug-fast-path.md
 .sdlc/docs/change-file.md
+.sdlc/docs/chore.md
 .sdlc/docs/consumer-requests.md
 .sdlc/docs/overrides.md
 .sdlc/docs/public-repos.md
@@ -45,6 +46,7 @@
 .sdlc/hooks/plan-gate.sh
 .sdlc/hooks/production-gate.sh
 .sdlc/hooks/protect-paths.sh
+.sdlc/LICENSE
 .sdlc/prompts/clause-check.md
 .sdlc/prompts/delivery-check.md
 .sdlc/prompts/spec-from-intent.md
@@ -55,11 +57,13 @@
 .sdlc/scripts/agent.sh
 .sdlc/scripts/auto-merge.sh
 .sdlc/scripts/bootstrap-github.sh
+.sdlc/scripts/check-chore.sh
 .sdlc/scripts/check-gate.sh
 .sdlc/scripts/check-plan-first.sh
 .sdlc/scripts/check-pr-title.sh
 .sdlc/scripts/check-stage.sh
 .sdlc/scripts/check-tests-first.sh
+.sdlc/scripts/chore-thread.sh
 .sdlc/scripts/ci-changes.sh
 .sdlc/scripts/ci-change-thread.sh
 .sdlc/scripts/clause-check.sh
@@ -83,6 +87,7 @@
 .sdlc/scripts/review-started.sh
 .sdlc/scripts/review-threads.sh
 .sdlc/scripts/spec-pr.sh
+.sdlc/scripts/sync-identical.sh
 .sdlc/scripts/sync-sdlc.sh
 .sdlc/scripts/tests-locked.sh
 .sdlc/scripts/tidy-worktrees.py
@@ -114,6 +119,7 @@
 .sdlc/src/sdlc/routing.py
 .sdlc/src/sdlc/stages.py
 .sdlc/src/sdlc/sweep.py
+.sdlc/sync-paths.txt
 .sdlc/templates/adr.md
 .sdlc/templates/bug.md
 .sdlc/templates/bug-spec.md

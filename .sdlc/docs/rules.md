@@ -46,6 +46,7 @@ A holder can hold part of a rule only, such as the plan gate holding "no code be
 | `review.finding-readable` | Quote what you refer to, say why it matters, suggest a fix, say who decides | nothing |
 | `review.important-thread` | Every Important finding is its own thread, starting `**Important` | `check: .sdlc/scripts/review-findings.sh` |
 | `review.ci-change-thread` | The job posts the `CI change: needs approval` thread; the review never does, and reviews those files as advice | `check: .sdlc/scripts/ci-change-thread.sh`, `check: .sdlc/scripts/descopes-decided.sh`, `test: tests/test_review_from_main.py::test_both_prompts_point_the_review_at_pr`, `eval: review-reads-the-prs-files-under-pr` |
+| `review.chore-cap` | A chore (`chore/<name>`) stays within `Chore limits:` and off the guarded paths; over the limit, the job posts the `Chore over cap: needs approval` thread; the review never does, and flags a chore that adds behaviour | `check: .sdlc/scripts/check-chore.sh`, `check: .sdlc/scripts/chore-thread.sh`, `check: .sdlc/scripts/descopes-decided.sh` |
 | `review.descope-thread` | A descope thread says `Descope: needs approval`; only a person's reply, or a person's resolve with a review after it, decides it (#365) | `check: .sdlc/scripts/descopes-decided.sh`, `check: .sdlc/scripts/descopes-status.sh` |
 | `review.nit-thread` | A Nit is a thread or a summary line starting `**Nit:**`; every counted Nit is in one | `check: .sdlc/scripts/review-findings.sh` |
 | `review.rereview-open-threads` | An open earlier thread still counts; a resolved but unaddressed one gets a new thread | `check: .sdlc/scripts/review-findings.sh` |
@@ -168,6 +169,7 @@ A holder can hold part of a rule only, such as the plan gate holding "no code be
 | `intent.one-stage` | No spec, plan or code at the intent stage (except the fast path) | `hook: .sdlc/hooks/plan-gate.sh`, `check: .sdlc/scripts/check-plan-first.sh` |
 | `intent.no-real-data` | Never real personal data in a bug report | nothing |
 | `intent.bug-path` | `Bug path: full` forces the full path; otherwise take the fast path when its conditions hold | `eval: bug-fast-path`, `eval: bug-needs-decision-full-path`, `eval: bug-path-full-setting` |
+| `intent.chore` | A few lines with no new behaviour, within `Chore limits:` and off the guarded paths, is a `chore/<name>` PR with no change folder; anything bigger is a change | `check: .sdlc/scripts/check-chore.sh`, `eval: intent-refuses-an-over-limit-chore` |
 | `intent.fast-path-open-question` | An open product question ends the fast path | `eval: bug-needs-decision-full-path` |
 | `intent.bug-pr-branch` | A full-path bug PR carries `bug.md` alone, with no spec.md and no code | nothing |
 | `intent.fast-path-branch` | A fast-path bug is built on the change's branch, with the number | `hook: .sdlc/hooks/plan-gate.sh`, `check: .sdlc/scripts/check-plan-first.sh` |
@@ -210,6 +212,7 @@ A holder can hold part of a rule only, such as the plan gate holding "no code be
 | `sdlc.never-handle-secrets` | Never ask for or handle a secret's value | nothing |
 | `sdlc.upgrade-steps` | Do every upgrade step; artifact changes go on their own change's PR; decisions go to their owner | `check: .sdlc/src/sdlc/cli.py::check_upgrade` |
 | `sdlc.no-framework-edits` | Don't edit framework files to make the sync pass | nothing |
+| `sdlc.sync-check-first` | Put the sync check's result at the top of the sync PR body | `test: tests/test_scenario.py::test_a_sync_says_whether_the_result_is_exactly_the_release` |
 | `sdlc.decline-reason` | Record a declined feature with the person's own reason | `check: .sdlc/src/sdlc/artifacts.py::check_features` |
 | `sdlc.list-declined` | After the update, list declined features once, without offering them | nothing |
 | `sdlc.not-now-or-not-for-us` | A no is either not now (nothing recorded) or not for us (recorded in .sdlc.toml) | `check: .sdlc/src/sdlc/artifacts.py::check_features` |
